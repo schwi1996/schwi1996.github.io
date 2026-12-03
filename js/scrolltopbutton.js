@@ -1,18 +1,12 @@
-/* assign button id to variable */
-let mybutton = document.getElementById("scrollTopButton");
+const scrollTopButton = document.getElementById('scrollTopButton');
 
-/* show button when user scrolls down */
-window.onscroll = function() {scrollFunction()};
-
-function scrollFunction() {
-  if (document.documentElement.scrollTop > 20) {
-    mybutton.style.display = "block";
-  } else {
-    mybutton.style.display = "none";
-  }
+function updateScrollTopButton() {
+  scrollTopButton.classList.toggle('is-visible', window.scrollY > 400);
 }
 
-/* scroll to top when user clicks button */
-function topFunction() {
-  document.documentElement.scrollTop = 0;
-}
+window.addEventListener('scroll', updateScrollTopButton, { passive: true });
+updateScrollTopButton();
+
+scrollTopButton.addEventListener('click', () => {
+  window.scrollTo({ top: 0 });
+});

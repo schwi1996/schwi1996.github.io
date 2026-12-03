@@ -4,138 +4,165 @@
     <meta charset="UTF-8">
     <meta name="author" content="Helen Liu">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Helen Liu Portfolio</title>
-    <link href="./img/favicon.png" rel="icon" type="image/x-icon"/>
+    <meta name="description" content="Helen Liu is a Vancouver-based software developer building fast, reliable web apps and backend systems.">
+    <title>Helen Liu | Software Developer</title>
+    <link href="./img/favicon.png" rel="icon" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,0..100&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
-
 </head>
 <body>
-    <div class="container">
-        <nav class="navigator">
-            <div id="one">
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="wordmark" href="#intro">Helen Liu</a>
+            <nav aria-label="Main">
                 <a href="#intro">Home</a>
-            </div>
-            <div id="two">
                 <a href="#about">About</a>
-            </div>
-            <div id="three">
                 <a href="#portfolio">Portfolio</a>
-            </div>
-        </nav>
-        <div id="intro">
-            <div id="intropad">
-                <h3>Hello, I'm Helen. Nice to meet you!</h3>
-                <h1><span class="typing"></span></h1>
-                <br>
-                <a href="#portfolio"><button class="option1">Portfolio</button></a>
-                <button class="option2"><a href="./pdf/Helen_Liu_Resume.pdf" target="_blank">Resume</a></button>
-            </div>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
-        <div id="about">
-            <div id="aboutpad">
-                <h1>About Me</h1>
-                <br>
-                <p class="sans">
-                    Hi, I’m Helen, a Software Developer based in Vancouver who likes building fast, reliable web apps and backend systems.
-                    <br>
-                    <br>
-                    Currently, I’m at FusionWare (contracted to Microsoft), where I build full-stack features, secure GraphQL/REST APIs, and work with Azure CI/CD pipelines. Before diving into software through BCIT’s Computer Systems Technology program, I earned a Biochemistry degree from UBC and worked everywhere from agricultural labs to QA on FIFA 21 at Electronic Arts.
-                    <br>
-                    <br>
-                    Outside of shipping code, I’m a longtime lifeguard and swim instructor, which mostly means I’m great at staying calm under pressure and explaining complex things simply (in both English and Mandarin). Always down to chat about tech, clean architecture, or good food.
-                </p>
-            </div>
-        </div>
-        <div id="portfolio">
-            <div id="portfoliopad">
-                <h1>Portfolio</h1>
-                <p>All completed with Agile methods, pair programming, team programming, and code reviews</p>
-                <br>
-                <br>
-                <div class="port-entry">
-                    <img class="portfolioicon" alt="umedi" src="./img/securitydrifticon.png">
-                    <div class="port-entry-text">
-                        <h2>SecurityDrift | May 2024</h2>
-                        <h4 class="sans">[Client Project]</h4>
-                        <p class="sans">Laravel, JavaScript, Nova, Socialite, Linux, Bash Script, Github</p>
-                        <p class="sans">Developed with a team of five and worked together with client to create SecurityDrift, an application that helps companies to track administrative changes in a system</p>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <div class="port-entry">
-                    <img class="portfolioicon" alt="umedi" src="./img/yvricon.jpg">
-                    <div class="port-entry-text">
-                        <h2>Crow's Nest | April 2024</h2>
-                        <h4 class="sans">[YVR Hackathon 2024 - Insightful Lens][3rd Place]</h4>
-                        <p class="sans">React, SQLite, Chart.js, Leaflet OpenStreetMap, YOLOv5</p>
-                        <p class="sans">An implementation of Crow's Nest design to assist in monitoring the flow of people at the airport</p>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <div class="port-entry">
-                    <img class="portfolioicon" alt="umedi" src="./img/qds2024icon.png">
-                    <div class="port-entry-text">
-                        <h2>StudyWithMe | Mar 2024</h2>
-                        <h4 class="sans">[QDS Hacks 2024] [2nd Place] [<a id="qds2024link" href="https://devpost.com/software/studywithme-wz6grf" target="_blank">Video Introduction</a>]</h4>
-                        <p class="sans">JavaScript, NextJS, Tailwind CSS, JWT, Github</p>
-                        <p class="sans">An application designed to help people study in an online environment</p>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <div class="port-entry">
-                    <img class="portfolioicon" alt="qds" src="./img/qdsicon.jpg">
-                    <div class="port-entry-text">
-                        <h2>Versify | Jan 2023</h2>
-                        <h4 class="sans">[QDS Hacks 2023] [4th Place]</h4>
-                        <p class="sans">HTML, CSS, JavaScript, FireStore, FireBase, BootStrap, Github, Figma</p>
-                        <p class="sans">An application that helps users access the most popular songs of the year in foreign languages</p>
-                    </div>
-                </div>
-                <br>
-                <br>
-                <div class="port-entry">
-                    <img class="portfolioicon" alt="umedi" src="./img/umediicon.png">
-                    <div class="port-entry-text">
-                        <h2>UMedi | Sep - Dec 2022</h2>
-                        <h4 class="sans">[Academic]</h4>
-                        <p class="sans">HTML, CSS, JavaScript, FireStore, FireBase, BootStrap, Github, Figma</p>
-                        <p class="sans">An application designed to remind and track users of their prescription and non-prescription medication</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <footer>
-            <div id="footerpad">&#9400;Helen Liu 2022</div>
-        </footer>
-        <button onclick="topFunction()" id="scrollTopButton" title="Scroll to top">&#11165;</button>
-    </div>
+    </header>
 
-    <!-- Link to JavaScript functions -->
-    <script src="./js/client.js"></script>
-    <script src="./js/scrolltopbutton.js"></script>
+    <main>
+        <section id="intro" class="hero">
+            <div class="wrap">
+                <h1>
+                    <span class="hello">Hello, I'm <span class="squiggle">Helen.</span></span>
+                    <span class="typed-line"><span class="typing">I like Coding</span></span>
+                </h1>
+                <p class="lead">Software developer in Vancouver, building fast, reliable web apps and backend systems. Nice to meet you!</p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="#portfolio">See my portfolio</a>
+                    <a class="btn btn-secondary" href="./pdf/Helen_Liu_Resume.pdf" target="_blank" rel="noopener">Read my resume</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="wrap about-grid">
+                <div class="about-text">
+                    <h2>About me</h2>
+                    <p>Hi, I’m Helen, a Software Developer based in Vancouver who likes building fast, reliable web apps and backend systems.</p>
+                    <p>Currently, I’m at FusionWare (contracted to Microsoft), where I build full-stack features, secure GraphQL/REST APIs, and work with Azure CI/CD pipelines. Before diving into software through BCIT’s Computer Systems Technology program, I earned a Biochemistry degree from UBC and worked everywhere from agricultural labs to QA on FIFA 21 at Electronic Arts.</p>
+                    <p>Outside of shipping code, I’m a longtime lifeguard and swim instructor, which mostly means I’m great at staying calm under pressure and explaining complex things simply (in both English and Mandarin). Always down to chat about tech, clean architecture, or good food.</p>
+                </div>
+                <ul class="facts" aria-label="Quick facts">
+                    <li>Based in Vancouver, BC</li>
+                    <li>FusionWare, contracted to Microsoft</li>
+                    <li>BCIT Computer Systems Technology</li>
+                    <li>UBC Biochemistry degree</li>
+                    <li>Lifeguard and swim instructor</li>
+                    <li>English and Mandarin</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <div class="wrap">
+                <h2>Portfolio</h2>
+                <p class="section-intro">All completed with Agile methods, pair programming, team programming, and code reviews.</p>
+
+                <div class="projects">
+                    <article class="project">
+                        <img class="project-icon" src="./img/securitydrifticon.png" alt="SecurityDrift logo">
+                        <div class="project-body">
+                            <h3>SecurityDrift <span class="date">May 2024</span></h3>
+                            <p class="meta"><span class="badge">Client project</span></p>
+                            <ul class="tags">
+                                <li>Laravel</li><li>JavaScript</li><li>Nova</li><li>Socialite</li><li>Linux</li><li>Bash</li><li>GitHub</li>
+                            </ul>
+                            <p>Developed with a team of five and worked together with the client to create SecurityDrift, an application that helps companies track administrative changes in a system.</p>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img class="project-icon" src="./img/yvricon.jpg" alt="YVR Hackathon logo">
+                        <div class="project-body">
+                            <h3>Crow's Nest <span class="date">April 2024</span></h3>
+                            <p class="meta"><span class="badge badge-award">3rd place</span><span class="badge">YVR Hackathon 2024, Insightful Lens</span></p>
+                            <ul class="tags">
+                                <li>React</li><li>SQLite</li><li>Chart.js</li><li>Leaflet OpenStreetMap</li><li>YOLOv5</li>
+                            </ul>
+                            <p>An implementation of the Crow's Nest design to assist in monitoring the flow of people at the airport.</p>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img class="project-icon" src="./img/qds2024icon.png" alt="QDS Hacks 2024 logo">
+                        <div class="project-body">
+                            <h3>StudyWithMe <span class="date">Mar 2024</span></h3>
+                            <p class="meta"><span class="badge badge-award">2nd place</span><span class="badge">QDS Hacks 2024</span><a class="text-link" href="https://devpost.com/software/studywithme-wz6grf" target="_blank" rel="noopener">Watch the video introduction</a></p>
+                            <ul class="tags">
+                                <li>JavaScript</li><li>NextJS</li><li>Tailwind CSS</li><li>JWT</li><li>GitHub</li>
+                            </ul>
+                            <p>An application designed to help people study in an online environment.</p>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img class="project-icon" src="./img/qdsicon.jpg" alt="QDS Hacks 2023 logo">
+                        <div class="project-body">
+                            <h3>Versify <span class="date">Jan 2023</span></h3>
+                            <p class="meta"><span class="badge badge-award">4th place</span><span class="badge">QDS Hacks 2023</span></p>
+                            <ul class="tags">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Firestore</li><li>Firebase</li><li>Bootstrap</li><li>GitHub</li><li>Figma</li>
+                            </ul>
+                            <p>An application that helps users access the most popular songs of the year in foreign languages.</p>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <img class="project-icon" src="./img/umediicon.png" alt="UMedi logo">
+                        <div class="project-body">
+                            <h3>UMedi <span class="date">Sep to Dec 2022</span></h3>
+                            <p class="meta"><span class="badge">Academic project</span></p>
+                            <ul class="tags">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Firestore</li><li>Firebase</li><li>Bootstrap</li><li>GitHub</li><li>Figma</li>
+                            </ul>
+                            <p>An application designed to remind and track users of their prescription and non-prescription medication.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="wrap">
+                <div class="contact-panel">
+                    <h2>Say hi</h2>
+                    <p>Always happy to talk about tech, clean architecture, or good food.</p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="mailto:helenliu2224@gmail.com">Email me</a>
+                        <a class="btn btn-secondary" href="https://www.linkedin.com/in/hliu-helen/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a class="btn btn-secondary" href="https://github.com/schwi1996" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">&copy; 2026 Helen Liu</div>
+    </footer>
+
+    <button type="button" id="scrollTopButton" aria-label="Scroll to top">&#8593;</button>
+
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-
-
     <script>
-
-        var typed = new Typed(".typing", {
-            strings: ["I like Coding", 
-                      "I like Music", 
-                      "I like Reading", 
-                      "I like Writing", 
-                      "I like Drawing",
-                      "How about you?"],
-
-            typeSpeed: 125,
-            backSpeed: 50,
-            loop: true,
-            smartBackspace: true,
-            showCursor: true,
-            cursorChar: '|'
-        })
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.Typed) {
+            new Typed('.typing', {
+                strings: ['I like Coding', 'I like Music', 'I like Reading', 'I like Writing', 'I like Drawing', 'How about you?'],
+                typeSpeed: 100,
+                backSpeed: 45,
+                loop: true,
+                smartBackspace: true,
+                showCursor: true,
+                cursorChar: '|'
+            });
+        }
     </script>
+    <script src="./js/scrolltopbutton.js"></script>
 </body>
 </html>
